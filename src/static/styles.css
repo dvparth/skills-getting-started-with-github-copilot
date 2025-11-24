@@ -63,6 +63,8 @@ section h3 {
   border: 1px solid #ddd;
   border-radius: 5px;
   background-color: #f9f9f9;
+  display: flex;
+  flex-direction: column;
 }
 
 .activity-card h4 {
@@ -141,4 +143,40 @@ footer {
   margin-top: 30px;
   padding: 20px;
   color: #666;
+}
+
+/* Participants section inside activity cards */
+.participants-section {
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #ffffff, #fbfbff);
+  border: 1px solid #eef1ff;
+}
+
+.participants-section h5 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  color: #1a237e;
+}
+
+.participants-list {
+  list-style: disc inside;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  display: block;
+}
+
+.participants-list li {
+  padding: 4px 0;
+  font-size: 14px;
+}
+
+/* Friendly placeholder when no participants */
+.no-participants {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+  font-style: italic;
 }
